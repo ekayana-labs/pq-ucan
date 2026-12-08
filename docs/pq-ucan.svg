@@ -5,7 +5,7 @@
 <rect width="980" height="1152" fill="#ffffff"/>
 <text x="30" y="24" fill="#57606a" font-size="13" font-weight="600">1</text>
 <text x="46" y="24" fill="#1f2328" font-size="13" font-weight="600">Delegate, attenuate, invoke</text>
-<rect x="30" y="40" width="290" height="40" fill="#ffe98a" stroke="#30363d"/>
+<rect x="30" y="40" width="290" height="40" fill="#dcd0fa" stroke="#30363d"/>
 <text x="42" y="57" fill="#1f2328" font-size="12" font-weight="600">Alice</text>
 <text x="85.0" y="57" fill="#57606a" font-size="11">owns the resource</text>
 <text x="42" y="72" fill="#1f2328" font-size="10" font-family="Menlo, Consolas, monospace">did:key:z6Mk...</text>
@@ -37,7 +37,7 @@
 <text x="102" y="296" fill="#1f2328" font-size="11">12 random bytes</text>
 <rect x="30" y="324" width="290" height="24" fill="#b5e07f" stroke="#30363d"/>
 <text x="175.0" y="340" text-anchor="middle" fill="#1f2328" font-size="11">Delegation 0, CID zdpu...A</text>
-<rect x="345" y="40" width="290" height="40" fill="#ffe98a" stroke="#30363d"/>
+<rect x="345" y="40" width="290" height="40" fill="#dcd0fa" stroke="#30363d"/>
 <text x="357" y="57" fill="#1f2328" font-size="12" font-weight="600">Bob</text>
 <text x="385.2" y="57" fill="#57606a" font-size="11">post-quantum</text>
 <text x="357" y="72" fill="#1f2328" font-size="10" font-family="Menlo, Consolas, monospace">did:key:z...</text>
@@ -69,7 +69,7 @@
 <text x="417" y="296" fill="#1f2328" font-size="11">12 random bytes</text>
 <rect x="345" y="324" width="290" height="24" fill="#b5e07f" stroke="#30363d"/>
 <text x="490.0" y="340" text-anchor="middle" fill="#1f2328" font-size="11">Delegation 1, CID zdpu...B</text>
-<rect x="660" y="40" width="290" height="40" fill="#ffe98a" stroke="#30363d"/>
+<rect x="660" y="40" width="290" height="40" fill="#dcd0fa" stroke="#30363d"/>
 <text x="672" y="57" fill="#1f2328" font-size="12" font-weight="600">Carol</text>
 <text x="715.0" y="57" fill="#57606a" font-size="11">wants to read a photo</text>
 <text x="672" y="72" fill="#1f2328" font-size="10" font-family="Menlo, Consolas, monospace">did:key:zDn...</text>
@@ -111,14 +111,14 @@
 <text x="490" y="384" text-anchor="middle" fill="#57606a" font-size="11">narrower command, with a policy</text>
 <text x="805" y="384" text-anchor="middle" fill="#57606a" font-size="11">executor is sub, as there is no aud</text>
 <text x="490" y="408" text-anchor="middle" fill="#1f2328" font-size="11">prf names each delegation by CID, root first. The executor looks them up in its own store. A missing one fails with MissingProof.</text>
-<rect x="30" y="420" width="8" height="8" fill="#b5e07f" stroke="#30363d"/>
-<text x="46" y="428" fill="#57606a" font-size="11">aud of each hop is the iss of the next</text>
-<rect x="500" y="420" width="8" height="8" fill="#b5e07f" stroke="#30363d"/>
-<text x="516" y="428" fill="#57606a" font-size="11">each cmd covers the next, on segment boundaries</text>
-<rect x="30" y="438" width="8" height="8" fill="#b5e07f" stroke="#30363d"/>
-<text x="46" y="446" fill="#57606a" font-size="11">sub stays Alice: only the resource owner can be the root</text>
-<rect x="500" y="438" width="8" height="8" fill="#b5e07f" stroke="#30363d"/>
-<text x="516" y="446" fill="#57606a" font-size="11">every hop's pol must hold for the invocation args</text>
+<path d="M30 424 L52 424" fill="none" stroke="#30363d" stroke-width="1.2" stroke-dasharray="5 3" marker-end="url(#tip)"/>
+<text x="62" y="428" fill="#57606a" font-size="11">aud of each hop is the iss of the next</text>
+<line x1="500" y1="424" x2="524" y2="424" stroke="#57606a" stroke-width="0.8" stroke-dasharray="2 3"/>
+<text x="532" y="428" fill="#57606a" font-size="11">each cmd covers the next, on segment boundaries</text>
+<circle cx="42" cy="442" r="2.5" fill="#57606a"/>
+<text x="62" y="446" fill="#57606a" font-size="11">sub stays Alice: only the resource owner can be the root</text>
+<circle cx="512" cy="442" r="2.5" fill="#57606a"/>
+<text x="532" y="446" fill="#57606a" font-size="11">every hop's pol must hold for the invocation args</text>
 <text x="30" y="486" fill="#57606a" font-size="13" font-weight="600">2</text>
 <text x="46" y="486" fill="#1f2328" font-size="13" font-weight="600">Anatomy of a token</text>
 <rect x="30" y="502" width="440" height="244" fill="#e3effc" stroke="#30363d"/>
@@ -163,16 +163,16 @@
 <text x="512" y="585" fill="#1f2328" font-size="11">ES256K</text>
 <text x="620" y="585" fill="#1f2328" font-size="10" font-family="Menlo, Consolas, monospace">34 01 ec 01 e7 01 12 71</text>
 <text x="938" y="585" text-anchor="end" fill="#1f2328" font-size="11">64</text>
-<rect x="500" y="592" width="450" height="22" fill="#fffbe0" stroke="#30363d"/>
+<rect x="500" y="592" width="450" height="22" fill="#efe9fd" stroke="#30363d"/>
 <text x="512" y="607" fill="#1f2328" font-size="11">ML-DSA-44</text>
 <text x="620" y="607" fill="#1f2328" font-size="10" font-family="Menlo, Consolas, monospace">34 01 90 24 71</text>
 <text x="938" y="607" text-anchor="end" fill="#1f2328" font-size="11">2420</text>
-<rect x="500" y="614" width="450" height="22" fill="#fffbe0" stroke="#30363d"/>
+<rect x="500" y="614" width="450" height="22" fill="#efe9fd" stroke="#30363d"/>
 <text x="512" y="629" fill="#1f2328" font-size="11">ML-DSA-65</text>
 <text x="620" y="629" fill="#1f2328" font-size="10" font-family="Menlo, Consolas, monospace">34 01 91 24 71</text>
 <text x="938" y="629" text-anchor="end" fill="#1f2328" font-size="11">3309</text>
 <text x="800" y="629" text-anchor="middle" fill="#57606a" font-size="10">FIPS 204, provisional</text>
-<rect x="500" y="636" width="450" height="22" fill="#fffbe0" stroke="#30363d"/>
+<rect x="500" y="636" width="450" height="22" fill="#efe9fd" stroke="#30363d"/>
 <text x="512" y="651" fill="#1f2328" font-size="11">ML-DSA-87</text>
 <text x="620" y="651" fill="#1f2328" font-size="10" font-family="Menlo, Consolas, monospace">34 01 92 24 71</text>
 <text x="938" y="651" text-anchor="end" fill="#1f2328" font-size="11">4627</text>
